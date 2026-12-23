@@ -1,7 +1,5 @@
-
 "use client";
 
-// @ts-expect-error React type declarations are unavailable in this project.
 import { useState } from "react";
 
 export default function Home() {
